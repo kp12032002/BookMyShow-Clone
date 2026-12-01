@@ -1,0 +1,392 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+    /* background-color: yellowgreen; */
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar__s1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bookmyshow__logo {
+    width: 120px;
+    cursor: pointer;
+}
+
+.navbar__s1__searchbar {
+    border: 1px solid #B3B3B3;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    padding: 8px;
+    border-radius: 3px;
+    width: 600px;
+
+}
+
+.navbar__s1__searchbar__inputbox {
+    outline: none;
+    border: none;
+    font-size: 16px;
+    width: 100%;
+    background-color: transparent;
+
+}
+
+.navbar__s2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar__s2__city {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.navbar__s2__profile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.user_logoo {
+    width: 20px;
+    padding: 2px;
+    border: 1px solid #B3B3B3;
+    border-radius: 50%;
+}
+
+/* Discover */
+
+.discover {
+    background-color: #F5F5F5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dedede;
+}
+
+.discover__s1 {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+}
+
+.discover__s1 p {
+    cursor: pointer;
+}
+
+.discover__s2 {
+    display: flex;
+    gap: 30px;
+    font-size: 11px;
+}
+
+.discover__s2 p {
+    cursor: pointer;
+}
+
+/* Recommended */
+
+.recommended {
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.recommended__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.recommended__title p {
+    color: red;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.recommended__movies {
+    margin-top: 10px;
+    display: flex;
+    gap: 30px;
+}
+
+.movie_card {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.movie_card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.movie_card p {
+    color: #666666;
+}
+
+/* Stream */
+
+.stream {
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.stream img {
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Events */
+
+.events {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.events__list {
+    display: flex;
+    gap: 30px;
+}
+
+.events__list img {
+    width: 220px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* Premieres */
+
+.premieres {
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    background-color: #2B3149;
+    color: white;
+}
+
+.premieres__banner {
+    width: 100%;
+}
+
+.premieres__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.premieres__title p {
+    color: red;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.premieres__list {
+    margin-top: 10px;
+    display: flex;
+    gap: 30px;
+}
+
+.premiere_card {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.premiere_card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #333333;
+    margin-top: 35px;
+}
+
+.footer__s1 {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.footer__s1__listyourshow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer__s1__listyourshow i {
+    font-size: 30px;
+}
+
+.footer__s1__contactButton {
+    background-color: #DC354B;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.footer__s2 {
+    background-color: #404040;
+    color: #d2d2d2;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.footer__s2 i {
+    font-size: 30px;
+    color: #d2d2d2;
+}
+
+.footer__s2 p {
+    font-size: 12px;
+    font-weight: 200;
+    margin-top: 5px;
+}
+
+.footer__s2 i:hover,
+.footer__s2 p:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.footer__s3 {
+    color: rgb(122, 122, 122);
+    padding-left: 10%;
+    padding-right: 10%;
+    font-size: 14px;
+}
+
+.footer__s3__list {
+    padding-top: 30px;
+}
+
+.footer__s3__movies {
+    display: flex;
+    gap: 5px;
+    cursor: pointer;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.footer__s3__movies h2 {
+    font-weight: 200;
+}
+
+.footer__s3__movies p {
+    font-size: 12px;
+}
+
+.footer__s3__movies p:hover {
+    color: white;
+}
+
+.footer__s4 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.footer__s4__emptybox {
+    height: 1px;
+    width: 40%;
+    background-color: rgb(122, 122, 122);
+}
+
+.footer__s4 img {
+    width: 150px;
+}
+
+.footer__s5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer__s5 i {
+    color: #333333;
+    font-size: 20px;
+    background-color: rgb(122, 122, 122);
+    height: 30px;
+    width: 30px;
+    padding: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.footer__s5 i:hover {
+    background-color: white;
+}
+
+.footer__s6 {
+    color: rgb(122, 122, 122);
+    padding-top: 35px;
+    padding-bottom: 45px;
+    font-size: 12px;
+    text-align: center;
+}
